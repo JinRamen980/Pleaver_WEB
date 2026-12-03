@@ -1,0 +1,9 @@
+{
+  "common": {
+    "appName": "Bogeulbogeul",
+    "description": "A shelter sponsorship platform where rescued animals send updates directly to their sponsors"
+  },
+  "home": {
+    "welcome": "Get updates from your shelter friends"
+  }
+}
