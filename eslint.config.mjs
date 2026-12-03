@@ -52,6 +52,11 @@ export default defineConfig([
     },
   },
   {
+    // CLI 스크립트(하네스·도구)는 결과를 표준 출력으로 내보낸다
+    files: ['.claude/**/*.mjs', 'scripts/**/*.mjs'],
+    rules: { 'no-console': 'off' },
+  },
+  {
     // next-intl 타입 확장은 interface 선언 병합이 필요하다
     files: ['src/shared/i18n/global.d.ts'],
     rules: { '@typescript-eslint/consistent-type-definitions': 'off' },
