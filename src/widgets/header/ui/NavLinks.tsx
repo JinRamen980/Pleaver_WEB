@@ -3,6 +3,7 @@ import { Link } from '@/shared/i18n';
 import { cn } from '@/shared/lib';
 
 const NAV_ITEMS = [
+  { href: '/', labelKey: 'home' },
   { href: '/chat', labelKey: 'chat' },
   { href: '/community', labelKey: 'community' },
 ] as const;
@@ -20,7 +21,8 @@ export function NavLinks({ pathname }: NavLinksProps) {
       <ul className="flex items-center gap-7">
         {NAV_ITEMS.map(({ href, labelKey }) => {
           const isActive =
-            pathname !== null && (pathname === href || pathname.startsWith(`${href}/`));
+            pathname !== null &&
+            (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
 
           return (
             <li key={href}>
