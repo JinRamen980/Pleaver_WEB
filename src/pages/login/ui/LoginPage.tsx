@@ -35,9 +35,9 @@ export async function LoginPage() {
           <Logo />
           <h1 className="mt-7 typo-h1 text-strong">{t('title')}</h1>
           <p className="typo-body-m text-sub">{t('description')}</p>
-          {/* 지금은 형식만 있는 로그인이라 바로 커뮤니티로 넘어간다. 실제 OAuth는 web-auth 참고 */}
+          {/* 지금은 형식만 있는 로그인이라 바로 후원 결제로 넘어간다. 실제 OAuth는 web-auth 참고 */}
           <Link
-            href="/community"
+            href="/payment"
             className="mt-6 flex h-13 items-center justify-center gap-2.5 rounded-full bg-white typo-label-l text-strong transition-colors hover:bg-white/70"
           >
             <Image src="/icons/google.svg" alt="" width={20} height={20} />

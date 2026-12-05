@@ -5,6 +5,7 @@
   },
   "nav": {
     "label": "Main menu",
+    "home": "Home",
     "chat": "Chat",
     "community": "Community"
   },
@@ -53,5 +54,41 @@
     "empty": "No posts yet. Be the first to write one!",
     "notFound": "We couldn't find this post",
     "backToList": "Back to list"
+  },
+  "home": {
+    "heroAlt": "A cat and a dog lying together on the grass",
+    "heroTitle": "Daily updates sent\nstraight from shelter pets",
+    "heroDescription": "Sponsor monthly and get updates from the animals in chat",
+    "start": "Start sponsoring",
+    "stepsTitle": "How it works",
+    "steps": {
+      "choose": {
+        "title": "Pick a shelter",
+        "description": "Choose a verified shelter that speaks to you"
+      },
+      "sponsor": {
+        "title": "Sponsor monthly",
+        "description": "Give an amount that feels right every month"
+      },
+      "updates": {
+        "title": "Get updates",
+        "description": "Receive photos and news from the shelter in chat"
+      }
+    },
+    "communityCopy": "Curious about other sponsors' adoption stories?",
+    "communityLink": "Explore the community"
+  },
+  "payment": {
+    "metaTitle": "Sponsorship payment",
+    "title": "Sponsorship payment",
+    "shelterName": "Sunny Animal Shelter",
+    "plan": "Monthly sponsorship",
+    "monthlyAmount": "Monthly amount",
+    "method": "Payment method",
+    "methodValue": "Quick pay",
+    "total": "Total",
+    "notice": "You won't be charged during the trial period.",
+    "pay": "Pay {amount}",
+    "amount": "₩{amount, number}"
   }
 }
