@@ -3,7 +3,81 @@
     "appName": "Bogeulbogeul",
     "description": "A shelter sponsorship platform where rescued animals send updates directly to their sponsors"
   },
-  "home": {
-    "welcome": "Get updates from your shelter friends"
+  "nav": {
+    "label": "Main menu",
+    "chat": "Chat",
+    "community": "Community"
+  },
+  "header": {
+    "home": "Pleaver home",
+    "chat": "Chat",
+    "notifications": "Notifications",
+    "profile": "My profile"
+  },
+  "login": {
+    "metaTitle": "Log in",
+    "heroAlt": "A cat and a dog lying together on the grass",
+    "heroCopy": "A small sponsorship\nbecomes a pet's every day",
+    "title": "Welcome!",
+    "description": "Log in to get updates from the animals you sponsor",
+    "google": "Continue with Google"
+  },
+  "chat": {
+    "title": "Chat",
+    "unread": "{count} unread messages",
+    "verified": "Verified shelter",
+    "roomMeta": "Shared with {members, number} members · You are D+{days}",
+    "todayAnimals": "Today's friends",
+    "search": "Search messages",
+    "more": "More",
+    "photoAlt": "Photo sent by the shelter",
+    "replyCount": "Reply {current}/{max}",
+    "remainingReplies": "Replies left",
+    "remainingCount": "{count} left",
+    "attachImage": "Send a photo",
+    "replyLabel": "Reply",
+    "replyPlaceholder": "Reply to the shelter",
+    "send": "Send",
+    "todayAnimalsTitle": "Friends in today's updates",
+    "replyRuleTitle": "Reply rules",
+    "replyRule": "You can reply up to 5 times per shelter message. You get 1 more for every 100 days together."
+  },
+  "community": {
+    "title": "Community",
+    "metaDescription": "Where sponsors share adoption stories and foster care tips",
+    "categoryLabel": "Boards",
+    "categories": {
+      "all": "All",
+      "adoptionReview": "Adoption stories",
+      "fosterInfo": "Foster care",
+      "free": "Free talk",
+      "myPosts": "My posts"
+    },
+    "write": "Write",
+    "sortLatest": "Latest",
+    "sortPopular": "Popular",
+    "popularTags": "Popular tags",
+    "likes": "Likes",
+    "comments": "Comments",
+    "breadcrumb": "Breadcrumb",
+    "postMeta": "{date} · {views, number} views",
+    "follow": "Follow",
+    "photoAlt": "Post photo",
+    "share": "Share",
+    "commentLabel": "Comment",
+    "commentPlaceholder": "Leave a kind comment",
+    "commentLikes": "Like {count}",
+    "reply": "Reply",
+    "saveDraft": "Save draft",
+    "submit": "Post",
+    "board": "Board",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Enter a title",
+    "contentLabel": "Content",
+    "contentPlaceholder": "Share your story with your pet",
+    "attachImages": "Attach photos",
+    "tagsLabel": "Tags",
+    "tagsPlaceholder": "Add tags",
+    "photoNotice": "Only upload photos with the consent of the shelter or family"
   }
 }
