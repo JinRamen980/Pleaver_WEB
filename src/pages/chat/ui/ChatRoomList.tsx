@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { cn } from '@/shared/lib';
-import { RoundImage } from './RoundImage';
+import { RoundImage } from '@/shared/ui/RoundImage';
 import type { ChatRoomSummary } from '../model/mock';
 
 type ChatRoomListProps = {

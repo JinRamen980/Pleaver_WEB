@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
+import { RoundImage } from '@/shared/ui/RoundImage';
 import { ChatComposer } from './ChatComposer';
 import { ChatMessageItem } from './ChatMessageItem';
-import { RoundImage } from './RoundImage';
 import { MOCK_ACTIVE_ROOM } from '../model/mock';
 import type { ChatMessage, TodayAnimal } from '../model/mock';
 

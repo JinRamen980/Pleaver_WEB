@@ -6,12 +6,19 @@
   "nav": {
     "label": "Main menu",
     "home": "Home",
+    "shelters": "Shelters",
     "chat": "Chat",
+    "adoption": "Adopt",
+    "live": "Live",
     "community": "Community"
   },
   "header": {
     "home": "Pleaver home",
-    "chat": "Chat"
+    "chat": "Chat",
+    "search": "Search",
+    "searchPlaceholder": "Search shelters or pets",
+    "notifications": "Notifications",
+    "profile": "My profile"
   },
   "login": {
     "metaTitle": "Log in",
@@ -19,7 +26,18 @@
     "heroCopy": "A small sponsorship\nbecomes a pet's every day",
     "title": "Welcome!",
     "description": "Log in to get updates from the animals you sponsor",
-    "google": "Continue with Google"
+    "google": "Continue with Google",
+    "kakao": "Continue with Kakao",
+    "naver": "Continue with Naver",
+    "apple": "Continue with Apple",
+    "orEmail": "or with email",
+    "email": "Email",
+    "emailPlaceholder": "example@pleaver.kr",
+    "password": "Password",
+    "passwordPlaceholder": "At least 8 characters",
+    "submit": "Log in",
+    "signUp": "Sign up",
+    "findPassword": "Forgot password"
   },
   "chat": {
     "title": "Chat",
@@ -44,51 +62,84 @@
   "community": {
     "title": "Community",
     "metaDescription": "Where sponsors share adoption stories and foster care tips",
+    "boardLabel": "Boards",
+    "boards": {
+      "all": "All",
+      "adoption": "Adoption stories",
+      "foster": "Foster tips",
+      "free": "Free talk",
+      "mine": "My posts"
+    },
+    "sorts": {
+      "latest": "Latest",
+      "popular": "Popular"
+    },
     "write": "Write",
+    "empty": "No posts yet. Be the first to write one!",
+    "popularTags": "Popular tags",
+    "adoptedThisWeek": "Adopted this week",
+    "adoptedCount": "{count} pets found a new family this week",
+    "notFound": "We couldn't find this post",
+    "backToList": "Back to list",
+    "breadcrumb": "Breadcrumb",
+    "postMeta": "{month}/{day} · {views, number} views",
+    "follow": "Follow",
+    "following": "Following",
+    "like": "Like",
+    "share": "Share",
+    "comments": "Comments",
+    "commentLabel": "Comment",
+    "commentPlaceholder": "Leave a kind comment",
+    "commentLikes": "{count} likes",
+    "reply": "Reply",
+    "draft": "Save draft",
+    "draftSaved": "Drafts {count}",
     "submit": "Post",
     "titleLabel": "Title",
     "titlePlaceholder": "Enter a title",
     "contentLabel": "Content",
     "contentPlaceholder": "Share your story with your pet",
-    "allPosts": "All posts",
-    "empty": "No posts yet. Be the first to write one!",
-    "notFound": "We couldn't find this post",
-    "backToList": "Back to list"
+    "addImage": "Add photo",
+    "removeImage": "Remove photo",
+    "tagLabel": "Tags",
+    "tagPlaceholder": "Add a tag",
+    "removeTag": "Remove #{tag}",
+    "photoNotice": "Only upload photos approved by the shelter or family"
   },
   "home": {
-    "heroAlt": "A cat and a dog lying together on the grass",
-    "heroTitle": "Daily updates sent\nstraight from shelter pets",
-    "heroDescription": "Sponsor monthly and get updates from the animals in chat",
-    "start": "Start sponsoring",
-    "stepsTitle": "How it works",
-    "steps": {
-      "choose": {
-        "title": "Pick a shelter",
-        "description": "Choose a verified shelter that speaks to you"
-      },
-      "sponsor": {
-        "title": "Sponsor monthly",
-        "description": "Give an amount that feels right every month"
-      },
-      "updates": {
-        "title": "Get updates",
-        "description": "Receive photos and news from the shelter in chat"
-      }
+    "greeting": "{nickname}, you've been with the pets for",
+    "daysSuffix": "days",
+    "stats": {
+      "shelters": "Sponsoring {count} shelters",
+      "amount": "₩{amount, number} donated",
+      "cheers": "{count, number} cheers sent"
     },
-    "communityCopy": "Curious about other sponsors' adoption stories?",
-    "communityLink": "Explore the community"
+    "newsBadge": "{count} new updates today",
+    "myShelters": "My shelters",
+    "findMore": "Find more",
+    "todayNews": "Today's updates",
+    "all": "All",
+    "needFamily": "Pets who need a family most",
+    "allAdoptions": "All adoption posts"
   },
   "payment": {
-    "metaTitle": "Sponsorship payment",
-    "title": "Sponsorship payment",
-    "shelterName": "Sunny Animal Shelter",
-    "plan": "Monthly sponsorship",
-    "monthlyAmount": "Monthly amount",
-    "method": "Payment method",
-    "methodValue": "Quick pay",
-    "total": "Total",
-    "notice": "You won't be charged during the trial period.",
-    "pay": "Pay {amount}",
-    "amount": "₩{amount, number}"
+    "metaTitle": "Join membership",
+    "verified": "Verified shelter",
+    "shelterMeta": "{region} · {members, number} members · {animals} pets in care",
+    "title": "Become a member of\n{shelter} Shelter",
+    "description": "Get daily updates in chat and support the shelter every month.",
+    "planLabel": "Monthly amount",
+    "monthly": "₩{amount, number} / month",
+    "popular": "Most popular",
+    "delivered": "About <strong>₩{amount, number}</strong> goes to the shelter each month",
+    "detail": "Details",
+    "benefits": {
+      "chat": "Shelter chat",
+      "community": "Member community",
+      "live": "Members-only live"
+    },
+    "join": "Join for ₩{amount, number} / month",
+    "trial": "It's a trial period, so you'll be charged ₩{amount, number}",
+    "cancelNotice": "Cancel anytime. You can keep using it until the next billing date."
   }
 }

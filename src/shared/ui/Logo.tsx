@@ -1,19 +1,18 @@
+import Image from 'next/image';
 import { cn } from '@/shared/lib';
 
 type LogoProps = {
   className?: string;
 };
 
-// 워드마크만 쓴다 (캐릭터 마크는 사용하지 않기로 함)
+// Figma Logo — 마크 + 워드마크
 export function Logo({ className }: LogoProps) {
   return (
-    <span
-      className={cn(
-        'font-logo text-[26px] leading-none font-extrabold tracking-[-0.02em] text-primary',
-        className,
-      )}
-    >
-      Pleaver
+    <span className={cn('flex items-center gap-2', className)}>
+      <Image src="/icons/logo-mark.svg" alt="" width={32} height={32} />
+      <span className="font-logo text-[26px] leading-none font-extrabold tracking-[-0.02em] text-primary">
+        Pleaver
+      </span>
     </span>
   );
 }

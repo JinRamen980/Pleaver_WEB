@@ -6,12 +6,19 @@
   "nav": {
     "label": "주요 메뉴",
     "home": "홈",
+    "shelters": "보호소",
     "chat": "채팅",
+    "adoption": "입양",
+    "live": "라이브",
     "community": "커뮤니티"
   },
   "header": {
     "home": "Pleaver 처음으로",
-    "chat": "채팅"
+    "chat": "채팅",
+    "search": "검색",
+    "searchPlaceholder": "보호소, 아이 이름 검색",
+    "notifications": "알림",
+    "profile": "내 프로필"
   },
   "login": {
     "metaTitle": "로그인",
@@ -19,7 +26,18 @@
     "heroCopy": "작은 후원이\n한 아이의 매일이 돼요",
     "title": "반가워요!",
     "description": "로그인하고 후원 중인 아이들의 소식을 받아보세요",
-    "google": "Google로 계속하기"
+    "google": "Google로 계속하기",
+    "kakao": "카카오로 계속하기",
+    "naver": "네이버로 계속하기",
+    "apple": "Apple로 계속하기",
+    "orEmail": "또는 이메일로",
+    "email": "이메일",
+    "emailPlaceholder": "example@pleaver.kr",
+    "password": "비밀번호",
+    "passwordPlaceholder": "8자 이상 입력해 주세요",
+    "submit": "로그인",
+    "signUp": "회원가입",
+    "findPassword": "비밀번호 찾기"
   },
   "chat": {
     "title": "채팅",
@@ -44,51 +62,84 @@
   "community": {
     "title": "커뮤니티",
     "metaDescription": "후원자들이 입양 후기와 임시보호 정보를 나누는 공간",
+    "boardLabel": "게시판",
+    "boards": {
+      "all": "전체",
+      "adoption": "입양 후기",
+      "foster": "임시보호 정보",
+      "free": "자유",
+      "mine": "내가 쓴 글"
+    },
+    "sorts": {
+      "latest": "최신순",
+      "popular": "인기순"
+    },
     "write": "글쓰기",
+    "empty": "아직 글이 없어요. 첫 글을 남겨 보세요!",
+    "popularTags": "인기 태그",
+    "adoptedThisWeek": "이번 주 가족을 찾은 아이들",
+    "adoptedCount": "이번 주 {count}마리가 새 가족을 만났어요",
+    "notFound": "글을 찾을 수 없어요",
+    "backToList": "목록으로",
+    "breadcrumb": "위치",
+    "postMeta": "{month}월 {day}일 · 조회 {views, number}",
+    "follow": "팔로우",
+    "following": "팔로잉",
+    "like": "좋아요",
+    "share": "공유",
+    "comments": "댓글",
+    "commentLabel": "댓글 내용",
+    "commentPlaceholder": "따뜻한 댓글을 남겨 주세요",
+    "commentLikes": "좋아요 {count}",
+    "reply": "답글 달기",
+    "draft": "임시 저장",
+    "draftSaved": "임시 저장 {count}",
     "submit": "등록하기",
     "titleLabel": "제목",
     "titlePlaceholder": "제목을 입력해 주세요",
     "contentLabel": "내용",
     "contentPlaceholder": "아이와 함께한 이야기를 들려주세요",
-    "allPosts": "전체 글",
-    "empty": "아직 글이 없어요. 첫 글을 남겨 보세요!",
-    "notFound": "글을 찾을 수 없어요",
-    "backToList": "목록으로"
+    "addImage": "사진 추가",
+    "removeImage": "사진 빼기",
+    "tagLabel": "태그",
+    "tagPlaceholder": "태그 추가",
+    "removeTag": "#{tag} 태그 빼기",
+    "photoNotice": "아이의 사진은 보호소·가족의 동의를 받은 것만 올려 주세요"
   },
   "home": {
-    "heroAlt": "풀밭에 함께 누워 있는 고양이와 강아지",
-    "heroTitle": "보호소 아이들이\n직접 보내는 매일의 소식",
-    "heroDescription": "정기 후원하고 아이들의 근황을 채팅으로 받아보세요",
-    "start": "후원 시작하기",
-    "stepsTitle": "이렇게 함께해요",
-    "steps": {
-      "choose": {
-        "title": "보호소 고르기",
-        "description": "인증된 보호소 중 마음이 가는 곳을 골라요"
-      },
-      "sponsor": {
-        "title": "정기 후원하기",
-        "description": "부담 없는 금액으로 매달 후원해요"
-      },
-      "updates": {
-        "title": "소식 받기",
-        "description": "보호소가 보내는 사진과 근황을 채팅으로 받아요"
-      }
+    "greeting": "{nickname}님, 아이들과 함께한 지",
+    "daysSuffix": "일째",
+    "stats": {
+      "shelters": "후원 중인 보호소 {count}곳",
+      "amount": "누적 후원 {amount, number}원",
+      "cheers": "보낸 응원 {count, number}번"
     },
-    "communityCopy": "다른 후원자들의 입양 후기가 궁금하다면",
-    "communityLink": "커뮤니티 둘러보기"
+    "newsBadge": "오늘 새 소식 {count}개",
+    "myShelters": "내 보호소",
+    "findMore": "더 찾기",
+    "todayNews": "오늘 도착한 소식",
+    "all": "전체",
+    "needFamily": "지금 가족이 가장 필요한 아이들",
+    "allAdoptions": "입양 공고 전체"
   },
   "payment": {
-    "metaTitle": "후원 결제",
-    "title": "후원 결제",
-    "shelterName": "햇살 동물보호소",
-    "plan": "매달 정기 후원",
-    "monthlyAmount": "월 후원 금액",
-    "method": "결제 수단",
-    "methodValue": "간편결제",
-    "total": "총 결제 금액",
-    "notice": "지금은 체험 기간이라 결제 금액이 청구되지 않아요.",
-    "pay": "{amount} 결제하기",
-    "amount": "{amount, number}원"
+    "metaTitle": "멤버십 가입",
+    "verified": "인증된 보호소",
+    "shelterMeta": "{region} · 멤버 {members, number}명 · 보호 중 {animals}마리",
+    "title": "{shelter} 보호소의\n멤버가 되어 주세요",
+    "description": "아이들의 하루를 채팅으로 받아보고, 매달 보호소를 함께 지켜요.",
+    "planLabel": "월 후원 금액",
+    "monthly": "월 {amount, number}원",
+    "popular": "가장 많이 선택",
+    "delivered": "매달 보호소에 약 <strong>{amount, number}원</strong>이 전달돼요",
+    "detail": "자세히",
+    "benefits": {
+      "chat": "보호소 채팅",
+      "community": "멤버 커뮤니티",
+      "live": "멤버 전용 라이브"
+    },
+    "join": "월 {amount, number}원으로 멤버 되기",
+    "trial": "지금은 체험 기간이라 {amount, number}원이 결제돼요",
+    "cancelNotice": "언제든 해지할 수 있고, 해지해도 다음 결제일까지 이용할 수 있어요"
   }
 }

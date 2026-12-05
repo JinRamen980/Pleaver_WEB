@@ -7,7 +7,7 @@ type RoundImageProps = {
   className?: string;
 };
 
-// 채팅 화면의 원형 프로필 사진
+// 원형 프로필·썸네일 사진
 export function RoundImage({ src, size, className }: RoundImageProps) {
   return (
     <span

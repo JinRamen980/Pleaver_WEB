@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/shared/i18n';
 import { Logo } from '@/shared/ui/Logo';
+import { RoundImage } from '@/shared/ui/RoundImage';
 import { HeaderNav } from './HeaderNav';
 import { NavLinks } from './NavLinks';
 
@@ -22,9 +23,29 @@ export function Header() {
           </Suspense>
         </div>
         <div className="flex items-center gap-3">
+          {/* 검색은 아직 형식만 있다 */}
+          <label className="flex h-10 w-65 items-center gap-2 rounded-full bg-muted px-4">
+            <Image src="/icons/search-18.svg" alt="" width={18} height={18} />
+            <span className="sr-only">{t('search')}</span>
+            <input
+              type="search"
+              placeholder={t('searchPlaceholder')}
+              className="min-w-0 flex-1 bg-transparent typo-body-s text-strong outline-none placeholder:text-disabled"
+            />
+          </label>
           <Link href="/chat" aria-label={t('chat')}>
             <Image src="/icons/header-chat.svg" alt="" width={28} height={40} />
           </Link>
+          <button type="button" aria-label={t('notifications')}>
+            <Image src="/icons/header-bell.svg" alt="" width={28} height={40} />
+          </button>
+          <button
+            type="button"
+            aria-label={t('profile')}
+            className="rounded-full border-2 border-primary"
+          >
+            <RoundImage src="/images/kongi.jpg" size={36} />
+          </button>
         </div>
       </div>
     </header>

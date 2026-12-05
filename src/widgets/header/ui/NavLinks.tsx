@@ -2,10 +2,14 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/shared/i18n';
 import { cn } from '@/shared/lib';
 
+// 보호소·입양·라이브 화면은 아직 없어 가장 가까운 화면으로 보낸다
 const NAV_ITEMS = [
-  { href: '/', labelKey: 'home' },
-  { href: '/chat', labelKey: 'chat' },
-  { href: '/community', labelKey: 'community' },
+  { href: '/', labelKey: 'home', activePaths: ['/'] },
+  { href: '/payment', labelKey: 'shelters', activePaths: ['/payment'] },
+  { href: '/chat', labelKey: 'chat', activePaths: ['/chat'] },
+  { href: '/', labelKey: 'adoption', activePaths: [] },
+  { href: '/', labelKey: 'live', activePaths: [] },
+  { href: '/community', labelKey: 'community', activePaths: ['/community'] },
 ] as const;
 
 type NavLinksProps = {
@@ -13,19 +17,22 @@ type NavLinksProps = {
   pathname: string | null;
 };
 
+function isActivePath(pathname: string, path: string) {
+  return pathname === path || (path !== '/' && pathname.startsWith(`${path}/`));
+}
+
 export function NavLinks({ pathname }: NavLinksProps) {
   const t = useTranslations('nav');
 
   return (
     <nav aria-label={t('label')}>
       <ul className="flex items-center gap-7">
-        {NAV_ITEMS.map(({ href, labelKey }) => {
+        {NAV_ITEMS.map(({ href, labelKey, activePaths }) => {
           const isActive =
-            pathname !== null &&
-            (pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)));
+            pathname !== null && activePaths.some((path) => isActivePath(pathname, path));
 
           return (
-            <li key={href}>
+            <li key={labelKey}>
               <Link
                 href={href}
                 aria-current={isActive ? 'page' : undefined}

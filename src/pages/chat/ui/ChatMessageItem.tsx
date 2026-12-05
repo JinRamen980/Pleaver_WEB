@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import { RoundImage } from './RoundImage';
+import { RoundImage } from '@/shared/ui/RoundImage';
 import type { ChatMessage } from '../model/mock';
 import { MAX_REPLY_COUNT } from '../model/mock';
 

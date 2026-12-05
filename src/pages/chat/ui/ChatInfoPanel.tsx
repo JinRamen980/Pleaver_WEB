@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl';
-import { RoundImage } from './RoundImage';
+import { RoundImage } from '@/shared/ui/RoundImage';
 import type { TodayAnimal } from '../model/mock';
 
 type ChatInfoPanelProps = {

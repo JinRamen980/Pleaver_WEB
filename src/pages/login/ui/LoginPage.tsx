@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
-import { Link } from '@/shared/i18n';
 import { Logo } from '@/shared/ui/Logo';
+import { LoginForm } from './LoginForm';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('login');
@@ -35,14 +35,7 @@ export async function LoginPage() {
           <Logo />
           <h1 className="mt-7 typo-h1 text-strong">{t('title')}</h1>
           <p className="typo-body-m text-sub">{t('description')}</p>
-          {/* 지금은 형식만 있는 로그인이라 바로 후원 결제로 넘어간다. 실제 OAuth는 web-auth 참고 */}
-          <Link
-            href="/payment"
-            className="mt-6 flex h-13 items-center justify-center gap-2.5 rounded-full bg-white typo-label-l text-strong transition-colors hover:bg-white/70"
-          >
-            <Image src="/icons/google.svg" alt="" width={20} height={20} />
-            {t('google')}
-          </Link>
+          <LoginForm />
         </div>
       </section>
     </main>
