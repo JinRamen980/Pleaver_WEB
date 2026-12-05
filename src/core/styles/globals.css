@@ -5,11 +5,20 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  /* 디자인 토큰(색상·폰트)은 Figma 확정 후 앱(tailwind.config.js)과 같은 값으로 맞춘다 */
+  /* 디자인 토큰은 Figma(Pleave) 변수와 같은 값. 앱(tailwind.config.js)과도 맞춘다 */
   --font-sans:
-    'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
-    'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    var(--font-gothic-a1), -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo',
+    'Noto Sans KR', sans-serif;
   --font-heading: var(--font-sans);
+  --font-logo: var(--font-nunito), var(--font-sans);
+  /* 텍스트 단계: color/text-strong · text-body · text-sub · text-disabled */
+  --color-strong: var(--text-strong);
+  --color-body: var(--text-body);
+  --color-sub: var(--text-sub);
+  --color-disabled: var(--text-disabled);
+  --color-surface: var(--surface);
+  --color-tint: var(--primary-tint);
+  --shadow-cta: 0 8px 10px rgb(242 119 110 / 0.28);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -51,24 +60,30 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: #fffbf8;
+  --foreground: #2b201d;
+  --surface: #ffffff;
+  --text-strong: #2b201d;
+  --text-body: #5a4a44;
+  --text-sub: #8f7f78;
+  --text-disabled: #cdbfb8;
+  --primary-tint: #fef1e9;
+  --card: #ffffff;
+  --card-foreground: #2b201d;
+  --popover: #ffffff;
+  --popover-foreground: #2b201d;
+  --primary: #f4895a;
+  --primary-foreground: #ffffff;
+  --secondary: #fef1e9;
+  --secondary-foreground: #f4895a;
+  --muted: #f8efe9;
+  --muted-foreground: #8f7f78;
+  --accent: #f8efe9;
+  --accent-foreground: #2b201d;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: #f0e4dc;
+  --input: #f8efe9;
+  --ring: #f4895a;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -129,4 +144,66 @@
   html {
     @apply font-sans;
   }
+}
+
+/* Figma 텍스트 스타일 (Gothic A1, 자간 -1.5%) — 앱의 Typography와 같은 이름 단계 */
+@utility typo-h1 {
+  font-size: 32px;
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+@utility typo-h2 {
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+@utility typo-h4 {
+  font-size: 17px;
+  line-height: 1.45;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+@utility typo-label-l {
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+@utility typo-label-m {
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+@utility typo-label-s {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+@utility typo-body-l {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+@utility typo-body-m {
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+@utility typo-body-s {
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+@utility typo-caption {
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: -0.015em;
 }
