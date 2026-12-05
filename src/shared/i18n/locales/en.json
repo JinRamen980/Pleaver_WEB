@@ -141,5 +141,93 @@
     "join": "Join for ₩{amount, number} / month",
     "trial": "It's a trial period, so you'll be charged ₩{amount, number}",
     "cancelNotice": "Cancel anytime. You can keep using it until the next billing date."
+  },
+  "guide": {
+    "metaTitle": "Test guide",
+    "title": "Please read before using Pleaver!",
+    "intro1": "Hello! This is <b>Pleaver</b>, a sponsorship platform that connects rescued animals and people. 🐾",
+    "intro2": "Pleaver is currently in its <b>first MVP stage</b>, and only the community is actually usable.",
+    "intro3": "Other features such as shelter onboarding, animal profiles, monthly sponsorship, and 1:N chat are built with screens and mock data to show the overall flow and direction. No real applications, payments, or data storage happen in those features.",
+    "intro4": "The goal of this test is not to evaluate a finished product, but <b>to check whether the problem Pleaver defined and its solution resonate with real users</b>.",
+    "visionTitle": "💡 The service Pleaver wants to build",
+    "vision1": "Pleaver wants to go beyond simply delivering donations to rescued animals, and keep sponsors and sheltered animals connected over time.",
+    "vision2": "Today, animal sponsorship often ends as a one-time donation. Sponsors rarely know how their money is used or how the animal they cared about is doing. Shelters also struggle to keep in touch with sponsors due to limited staff and time.",
+    "vision3": "To solve this, Pleaver is planning the following features.",
+    "features": [
+      {
+        "title": "Shelter onboarding and animal profiles",
+        "items": [
+          "Shelters apply to join and start after admin approval",
+          "Photos, name, age, personality, and rescue story of each animal",
+          "Urgent animals are featured first along with adoption posts"
+        ]
+      },
+      {
+        "title": "Monthly sponsorship",
+        "items": [
+          "Choose a shelter and sponsor it every month",
+          "Easy amounts such as ₩5,000, ₩10,000, ₩20,000, and ₩30,000",
+          "Turning one-time donations into ongoing support"
+        ]
+      },
+      {
+        "title": "1:N chat from the animal’s point of view",
+        "items": [
+          "Shelters send updates and photos to many sponsors as if the animal is talking",
+          "Sponsors follow the animal’s daily life and can reply",
+          "Shelters read replies and can share them with other sponsors"
+        ]
+      },
+      {
+        "title": "Rescue animal community",
+        "items": [
+          "Share adoption stories, foster experiences, and rescue information",
+          "Like and comment on posts to talk with other users",
+          "A place where people who care about rescued animals help each other"
+        ]
+      },
+      {
+        "title": "Adoption and information sharing",
+        "items": [
+          "Apply to adopt sheltered animals",
+          "Share adoption stories and foster tips",
+          "Helping sponsorship lead to real adoption and care"
+        ]
+      }
+    ],
+    "feedbackTitle": "📝 What feedback are we looking for?",
+    "feedbackIntro": "Rather than feature completeness, we’d love to hear your thoughts on the direction Pleaver is heading.",
+    "questions": [
+      {
+        "label": "Problem",
+        "text": "Do you relate to the problem that animal sponsorship ends as a one-time donation and it’s hard to hear about the animal afterward?"
+      },
+      {
+        "label": "Solution",
+        "text": "Do you think sharing updates from the animal’s point of view and talking with sponsors solves this problem?"
+      },
+      {
+        "label": "Direction",
+        "text": "Can combining monthly sponsorship with 1:N chat offer value that other platforms don’t?"
+      },
+      {
+        "label": "Intent to use",
+        "text": "If this service launched, would you use it or sign up for monthly sponsorship?"
+      },
+      {
+        "label": "Suggestions",
+        "text": "Are there features you’d like Pleaver to offer, or anything missing from the current plan?"
+      }
+    ],
+    "feedbackOpen": "There are no right answers. Along with positive feedback, please share honestly if you think the problem is wrong, have doubts about the solution, or want other features.",
+    "feedbackThanks": "Your feedback will help us check whether Pleaver is truly needed and improve it.",
+    "closing": "Thank you for taking the time to join this test! 🐾",
+    "mailCta": "Send feedback by email",
+    "mailSubject": "[Pleaver test feedback]",
+    "mailHint": "Goes straight to {email}",
+    "confirm": "Got it",
+    "confirmLocked": "Please read to the end",
+    "reopenHint": "You can open this again anytime with the “Send feedback” button at the bottom right",
+    "fab": "Send feedback"
   }
 }

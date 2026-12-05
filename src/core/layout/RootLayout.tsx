@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { SITE_URL } from '@/shared/config';
 import { routing } from '@/shared/i18n';
+import { FeedbackFab, TestGuideDialog } from '@/widgets/test-guide';
 import { AppProvider } from '../providers';
 import '../styles/globals.css';
 
@@ -34,7 +35,12 @@ export async function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang={locale} className={`${gothicA1.variable} ${nunito.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
-        <AppProvider>{children}</AppProvider>
+        <AppProvider>
+          {children}
+          {/* 테스트 기간 안내: 처음 들어오면 모달, 이후엔 오른쪽 아래 버튼으로 다시 보기 */}
+          <TestGuideDialog />
+          <FeedbackFab />
+        </AppProvider>
       </body>
     </html>
   );
