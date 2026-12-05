@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
-import { API_URL } from '@/shared/config';
+import { Link } from '@/shared/i18n';
 import { Logo } from '@/shared/ui/Logo';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -35,14 +35,14 @@ export async function LoginPage() {
           <Logo />
           <h1 className="mt-7 typo-h1 text-strong">{t('title')}</h1>
           <p className="typo-body-m text-sub">{t('description')}</p>
-          {/* 소셜 로그인은 서버가 OAuth 리다이렉트를 처리한다 (web-auth) */}
-          <a
-            href={`${API_URL}/auth/google`}
+          {/* 지금은 형식만 있는 로그인이라 바로 커뮤니티로 넘어간다. 실제 OAuth는 web-auth 참고 */}
+          <Link
+            href="/community"
             className="mt-6 flex h-13 items-center justify-center gap-2.5 rounded-full bg-white typo-label-l text-strong transition-colors hover:bg-white/70"
           >
             <Image src="/icons/google.svg" alt="" width={20} height={20} />
             {t('google')}
-          </a>
+          </Link>
         </div>
       </section>
     </main>
