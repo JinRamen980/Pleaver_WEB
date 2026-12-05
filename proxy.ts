@@ -7,5 +7,6 @@ export default createMiddleware(routing);
 
 export const config = {
   // api, _next, _vercel, 확장자가 있는 파일(favicon.ico, sitemap.xml 등)은 제외
-  matcher: '/((?!api|_next|_vercel|.*\..*).*)',
+  // 문자열 안이라 \. 이 아니라 \\. 로 써야 정규식의 '.'(점 문자)가 된다
+  matcher: '/((?!api|_next|_vercel|.*\\..*).*)',
 };
