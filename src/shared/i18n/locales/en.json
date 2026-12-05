@@ -229,5 +229,63 @@
     "confirmLocked": "Please read to the end",
     "reopenHint": "You can open this again anytime with the “Send feedback” button at the bottom right",
     "fab": "Send feedback"
+  },
+  "live": {
+    "title": "Live",
+    "description": "Members-only lives are visible to that shelter’s members",
+    "onAir": "On air now",
+    "scheduled": "Upcoming lives",
+    "viewersLong": "{count, number} watching",
+    "viewers": "{count, number}",
+    "airing": "{shelter} · live for {minutes} min",
+    "watchMeta": "{shelter} · started {time} · members only",
+    "like": "Like",
+    "gift": "Gift",
+    "share": "Share",
+    "replays": "Past live replays",
+    "chat": "Live chat",
+    "members": "{count, number} members",
+    "chatPlaceholder": "Leave a cheer",
+    "sendCheer": "Send a cheer",
+    "send": "Send",
+    "me": "Me"
+  },
+  "adoption": {
+    "title": "Pets waiting for a family",
+    "metaTitle": "Adopt",
+    "description": "Anyone can apply to adopt, sponsor or not. Find the one that speaks to you.",
+    "urgentTitle": "They need a family most right now",
+    "urgentDescription": "Pets scheduled for euthanasia or waiting a long time. Adopting one comes with food support.",
+    "prev": "Previous",
+    "next": "Next",
+    "species": {
+      "all": "All",
+      "dog": "Dogs",
+      "cat": "Cats",
+      "etc": "Others"
+    },
+    "region": "Region",
+    "age": "Age",
+    "gender": "Sex",
+    "sortLatest": "Newest",
+    "like": "Save",
+    "empty": "No pets match these filters",
+    "notFound": "We couldn’t find this pet",
+    "backToList": "Back to adoption",
+    "photoCount": "{current} / {total}",
+    "photoAlt": "{name} photo {index}",
+    "info": {
+      "breed": "Breed",
+      "age": "Age",
+      "weight": "Weight",
+      "neutered": "Neutered",
+      "vaccinated": "Vaccinated",
+      "sheltered": "Sheltered"
+    },
+    "shelteredDays": "Day {days}",
+    "traits": "About me",
+    "shelterComment": "A word from the shelter",
+    "apply": "Apply to adopt {name}",
+    "shelterCommunity": "Shelter community"
   }
 }

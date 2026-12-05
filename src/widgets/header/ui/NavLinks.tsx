@@ -2,13 +2,13 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/shared/i18n';
 import { cn } from '@/shared/lib';
 
-// 보호소·입양·라이브 화면은 아직 없어 가장 가까운 화면으로 보낸다
+// 보호소 화면은 아직 없어 가장 가까운 화면으로 보낸다
 const NAV_ITEMS = [
   { href: '/', labelKey: 'home', activePaths: ['/'] },
   { href: '/payment', labelKey: 'shelters', activePaths: ['/payment'] },
   { href: '/chat', labelKey: 'chat', activePaths: ['/chat'] },
-  { href: '/', labelKey: 'adoption', activePaths: [] },
-  { href: '/', labelKey: 'live', activePaths: [] },
+  { href: '/adoption', labelKey: 'adoption', activePaths: ['/adoption'] },
+  { href: '/live', labelKey: 'live', activePaths: ['/live'] },
   { href: '/community', labelKey: 'community', activePaths: ['/community'] },
 ] as const;
 

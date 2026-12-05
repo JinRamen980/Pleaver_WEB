@@ -229,5 +229,63 @@
     "confirmLocked": "안내를 끝까지 읽어 주세요",
     "reopenHint": "오른쪽 아래 ‘피드백 보내기’ 버튼으로 언제든 다시 볼 수 있어요",
     "fab": "피드백 보내기"
+  },
+  "live": {
+    "title": "라이브",
+    "description": "멤버 전용 라이브는 해당 보호소 멤버만 볼 수 있어요",
+    "onAir": "지금 방송 중",
+    "scheduled": "예정된 라이브",
+    "viewersLong": "{count, number}명 시청",
+    "viewers": "{count, number}명",
+    "airing": "{shelter} · {minutes}분째 방송 중",
+    "watchMeta": "{shelter} · {time} 시작 · 멤버 전용",
+    "like": "좋아요",
+    "gift": "후원",
+    "share": "공유",
+    "replays": "지난 라이브 다시보기",
+    "chat": "실시간 채팅",
+    "members": "멤버 {count, number}",
+    "chatPlaceholder": "응원 남기기",
+    "sendCheer": "응원 보내기",
+    "send": "보내기",
+    "me": "나"
+  },
+  "adoption": {
+    "title": "가족을 기다리는 아이들",
+    "metaTitle": "입양",
+    "description": "후원하지 않아도 누구나 입양 신청할 수 있어요. 마음이 가는 아이를 찾아보세요.",
+    "urgentTitle": "지금 가족이 가장 필요해요",
+    "urgentDescription": "안락사 예정 · 장기 미입양 아이들이에요. 입양하면 입양 지원금(사료)을 받을 수 있어요.",
+    "prev": "이전",
+    "next": "다음",
+    "species": {
+      "all": "전체",
+      "dog": "강아지",
+      "cat": "고양이",
+      "etc": "기타"
+    },
+    "region": "지역",
+    "age": "나이",
+    "gender": "성별",
+    "sortLatest": "최신 등록순",
+    "like": "찜하기",
+    "empty": "조건에 맞는 아이가 없어요",
+    "notFound": "아이를 찾을 수 없어요",
+    "backToList": "입양 공고로 돌아가기",
+    "photoCount": "{current} / {total}",
+    "photoAlt": "{name} 사진 {index}",
+    "info": {
+      "breed": "품종",
+      "age": "나이",
+      "weight": "체중",
+      "neutered": "중성화",
+      "vaccinated": "접종",
+      "sheltered": "보호"
+    },
+    "shelteredDays": "{days}일째",
+    "traits": "이런 아이예요",
+    "shelterComment": "보호소 선생님의 한마디",
+    "apply": "{name} 입양 신청하기",
+    "shelterCommunity": "보호소 커뮤니티"
   }
 }

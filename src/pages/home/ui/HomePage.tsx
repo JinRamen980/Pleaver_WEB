@@ -149,7 +149,7 @@ export function HomePage() {
       </div>
 
       <section className="mt-13 flex flex-col gap-4.5">
-        <SectionHeader title={t('needFamily')} moreLabel={t('allAdoptions')} moreHref="/" />
+        <SectionHeader title={t('needFamily')} moreLabel={t('allAdoptions')} moreHref="/adoption" />
         <div className="flex gap-5">
           {MOCK_ADOPT_ANIMALS.map((animal) => (
             <AdoptCard key={animal.id} animal={animal} />
