@@ -15,6 +15,8 @@ export default getRequestConfig(async ({ locale }) => {
 
   return {
     locale,
+    // 서버·브라우저의 날짜 표시가 같도록 고정 (서비스 지역 기준)
+    timeZone: 'Asia/Seoul',
     messages: (await import(`./locales/${locale}.json`)).default,
   };
 });

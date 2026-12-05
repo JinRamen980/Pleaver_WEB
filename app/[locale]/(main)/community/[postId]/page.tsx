@@ -1,5 +1,1 @@
-export {
-  CommunityPostPage as default,
-  generateMetadata,
-  generateStaticParams,
-} from '@/pages/community-post';
+export { CommunityPostPage as default, generateMetadata } from '@/pages/community-post';

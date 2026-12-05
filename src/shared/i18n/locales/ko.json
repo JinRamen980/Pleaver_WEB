@@ -10,9 +10,7 @@
   },
   "header": {
     "home": "Pleaver 처음으로",
-    "chat": "채팅",
-    "notifications": "알림",
-    "profile": "내 프로필"
+    "chat": "채팅"
   },
   "login": {
     "metaTitle": "로그인",
@@ -45,39 +43,15 @@
   "community": {
     "title": "커뮤니티",
     "metaDescription": "후원자들이 입양 후기와 임시보호 정보를 나누는 공간",
-    "categoryLabel": "게시판",
-    "categories": {
-      "all": "전체",
-      "adoptionReview": "입양 후기",
-      "fosterInfo": "임시보호 정보",
-      "free": "자유",
-      "myPosts": "내가 쓴 글"
-    },
     "write": "글쓰기",
-    "sortLatest": "최신순",
-    "sortPopular": "인기순",
-    "popularTags": "인기 태그",
-    "likes": "좋아요",
-    "comments": "댓글",
-    "breadcrumb": "현재 위치",
-    "postMeta": "{date} · 조회 {views, number}",
-    "follow": "팔로우",
-    "photoAlt": "게시글 사진",
-    "share": "공유",
-    "commentLabel": "댓글 내용",
-    "commentPlaceholder": "따뜻한 댓글을 남겨 주세요",
-    "commentLikes": "좋아요 {count}",
-    "reply": "답글 달기",
-    "saveDraft": "임시 저장",
     "submit": "등록하기",
-    "board": "게시판",
     "titleLabel": "제목",
     "titlePlaceholder": "제목을 입력해 주세요",
     "contentLabel": "내용",
     "contentPlaceholder": "아이와 함께한 이야기를 들려주세요",
-    "attachImages": "사진 첨부",
-    "tagsLabel": "태그",
-    "tagsPlaceholder": "태그 추가",
-    "photoNotice": "아이의 사진은 보호소·가족의 동의를 받은 것만 올려 주세요"
+    "allPosts": "전체 글",
+    "empty": "아직 글이 없어요. 첫 글을 남겨 보세요!",
+    "notFound": "글을 찾을 수 없어요",
+    "backToList": "목록으로"
   }
 }

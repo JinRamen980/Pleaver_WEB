@@ -10,9 +10,7 @@
   },
   "header": {
     "home": "Pleaver home",
-    "chat": "Chat",
-    "notifications": "Notifications",
-    "profile": "My profile"
+    "chat": "Chat"
   },
   "login": {
     "metaTitle": "Log in",
@@ -45,39 +43,15 @@
   "community": {
     "title": "Community",
     "metaDescription": "Where sponsors share adoption stories and foster care tips",
-    "categoryLabel": "Boards",
-    "categories": {
-      "all": "All",
-      "adoptionReview": "Adoption stories",
-      "fosterInfo": "Foster care",
-      "free": "Free talk",
-      "myPosts": "My posts"
-    },
     "write": "Write",
-    "sortLatest": "Latest",
-    "sortPopular": "Popular",
-    "popularTags": "Popular tags",
-    "likes": "Likes",
-    "comments": "Comments",
-    "breadcrumb": "Breadcrumb",
-    "postMeta": "{date} · {views, number} views",
-    "follow": "Follow",
-    "photoAlt": "Post photo",
-    "share": "Share",
-    "commentLabel": "Comment",
-    "commentPlaceholder": "Leave a kind comment",
-    "commentLikes": "Like {count}",
-    "reply": "Reply",
-    "saveDraft": "Save draft",
     "submit": "Post",
-    "board": "Board",
     "titleLabel": "Title",
     "titlePlaceholder": "Enter a title",
     "contentLabel": "Content",
     "contentPlaceholder": "Share your story with your pet",
-    "attachImages": "Attach photos",
-    "tagsLabel": "Tags",
-    "tagsPlaceholder": "Add tags",
-    "photoNotice": "Only upload photos with the consent of the shelter or family"
+    "allPosts": "All posts",
+    "empty": "No posts yet. Be the first to write one!",
+    "notFound": "We couldn't find this post",
+    "backToList": "Back to list"
   }
 }

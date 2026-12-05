@@ -1,1 +1,1 @@
-export { CommunityPostPage, generateMetadata, generateStaticParams } from './ui/CommunityPostPage';
+export { CommunityPostPage, generateMetadata } from './ui/CommunityPostPage';
